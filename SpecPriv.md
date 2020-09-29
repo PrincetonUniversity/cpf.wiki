@@ -2,7 +2,7 @@
 
 ## Points-to Profiler
 
-### Description in the paper
+### Description in the paper ([Johnson et al. PLDI '12](https://liberty.princeton.edu/Publications/pldi12_privateer.pdf))
 > The profiler names dynamic objects (e.g., `malloc` or `new`) or stack slots
 > according to the instruction which allocates them and a dynamic context. The
 > dynamic context distinguishes dynamic instances of a static instruction by
