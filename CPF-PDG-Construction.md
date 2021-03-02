@@ -1,4 +1,3 @@
-This page explains how currently CPF constructs PDG and its repeated portion with NOELLE and SCAF.    
 Inside [PDGBuilder](https://github.com/PrincetonUniversity/cpf/blob/master/liberty/lib/Speculation/PDGBuilder.cpp#L52), we first created a PDG of the loop of Interest by using NOELLE [constructor](https://github.com/scampanoni/noelle/blob/master/src/core/pdg/src/PDG.cpp#L59). 
 * This PDG only consists of nodes representing basic blocks of the loop
 
