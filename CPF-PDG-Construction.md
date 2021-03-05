@@ -1,3 +1,12 @@
+## High-Level View
+- RemedSelector inherits ModulePass and Selector
+- Selector computerVertices (get module loops)
+- Selector calls PDGBuilder
+  - Selector inherits UpdateOnClone (an interface which allows analysis to be updated when cloning functions)
+- 
+
+
+
 Inside [PDGBuilder](https://github.com/PrincetonUniversity/cpf/blob/master/liberty/lib/Speculation/PDGBuilder.cpp#L52), we first created a PDG of the loop of Interest by using NOELLE [constructor](https://github.com/scampanoni/noelle/blob/master/src/core/pdg/src/PDG.cpp#L59). 
 * This PDG only consists of nodes representing basic blocks of the loop
 
