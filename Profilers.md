@@ -6,7 +6,7 @@ With LLVM profile, record the edge count and facilitate control speculation.
 
 - Loop Profiler
 
-[Loop Profiling](Loop Profiling) profiles the execution time of all loops and functions. This is used to highlight the hot loops/functions and to estimate the cost after parallelization.
+[Loop Profiling](Loop-Profiling) profiles the execution time of all loops and functions. This is used to highlight the hot loops/functions and to estimate the cost after parallelization.
 
 - LAMP Profiler
 
