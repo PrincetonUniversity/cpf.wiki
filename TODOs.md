@@ -22,7 +22,7 @@
   `std::vector<LoopStructure *> *getLoopStructures(void);`
   `LoopDependenceInfo *getLoop(LoopStructure *loop`
 From LoopDependenceInfo object, invokes:
-SCCDAGAttrs *getSCCManager(void) const;
+`SCCDAGAttrs *getSCCManager(void) const;`
   This gets better PDG and SCCDAG than building ourselves.
 
 ### Induction Variables
