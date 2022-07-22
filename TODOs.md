@@ -1,48 +1,63 @@
 ## NOELLE
 
 ### Make process
-@Simone
+@Tommy
 
-- generate top-level Makefile and CMakefile
+- generate top-level Makefile and CMakeFile
+- CMake branch
 
 ### Inlining
 @Simone
 
-- A new design with engine and protocols from the clients.
+- A new design with engine and protocols from the clients
+    - Engine under core
+    - Customizations (a set of starting functions, traversing order (lambda function), ordered list of inlining)
 - Compute all options in one pass and the client decides on the subset.
 
-
 ## CPF
+
+### Preprocessing
+@Ziyang
+
+- Switch to gclang
+- Check the output of the regression benchmarks
 
 ### PDG
 @Ziyang
 
-- Switch to NOELLE's PDG (`-noelle-disable-pdg-svf`)
+- [x] Switch to NOELLE's PDG (`-noelle-disable-pdg-svf`)
+    -  Need to disable NOELLE's callgraph integration with SVF as well @Simone
 - LoopDependenceInfo
   `std::vector<LoopStructure *> *getLoopStructures(void);`
   `LoopDependenceInfo *getLoop(LoopStructure *loop`
 From LoopDependenceInfo object, invokes:
 `SCCDAGAttrs *getSCCManager(void) const;`
   This gets better PDG and SCCDAG than building ourselves.
+- SCCManger: create SCCDAG from the optimistic version of the loop DG @Simone
+- NOELLE builds the full program PDG, should build loop instead @Simone
 
 ### Induction Variables
 @Ziyang
 
-- Use NOELLE's
+- [x] Use NOELLE's
 
 ### Loops
+@Ziyang
 
 - LoopStructure to replace GimmeLoop and ModuleLoop
 
 ### Profilers
+@Ziyang/Yebin
 
 Decouple the profilers from CPF.
 
 ### DbgClean
+@Ziyang
 
 - Look into NOELLE's metadata clean
 
 ### Metadata (namer)
+@Ziyang
 
 - Replace with NOELLE's metadata manager
 
@@ -51,6 +66,7 @@ Decouple the profilers from CPF.
 - Merge with devirtualizer
 
 ### Graph Algorithms
+@Ziyang
 
 - Check the usage in CPF
 - Merge with NOELLE
@@ -61,15 +77,18 @@ Decouple the profilers from CPF.
 - Should get replaced by SLAMP, in its own repository
 
 ### Redux
+@Brian/Simone
 
 - Profile-guided reduction only
 - Use NOELLE's static reduction
+   - Moving non-speculative functionalities from CPF to NOELLE 
 
-### Repl
+### REPL
 @Yian
 
 - Merge into NOELLE, maybe clients use them differently
 
 ### Utilities
+@Ziyang: CPF ones
 
 - Check each one in CPF and SCAF, check users
