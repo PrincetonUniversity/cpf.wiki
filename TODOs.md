@@ -27,6 +27,7 @@
 
 - Switch to gclang
 - Check the output of the regression benchmarks
+- Check NOELLEGym
 
 ### PDG
 @Ziyang
