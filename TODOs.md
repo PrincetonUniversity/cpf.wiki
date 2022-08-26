@@ -14,6 +14,12 @@
     - Customizations (a set of starting functions, traversing order (lambda function), ordered list of inlining)
 - Compute all options in one pass and the client decides on the subset.
 
+### Loop DG Optimistic
+@Simone
+
+- A design that allows DG returned by LoopDependenceInfo to be modified, then generate another LDI object with the modified DG with an option to ignore all removable edges
+
+
 ## CPF
 
 ### Preprocessing
