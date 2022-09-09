@@ -41,7 +41,7 @@ From LoopDependenceInfo object, invokes:
 `SCCDAGAttrs *getSCCManager(void) const;`
   This gets better PDG and SCCDAG than building ourselves.
 - SCCManger: create SCCDAG from the optimistic version of the loop DG @Simone
-- NOELLE builds the full program PDG, should build loop instead @Simone
+- [x] NOELLE builds the full program PDG, should build loop instead @Simone
 
 ### Induction Variables
 @Ziyang
