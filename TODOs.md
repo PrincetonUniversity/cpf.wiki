@@ -96,7 +96,8 @@ Decouple the profilers from CPF.
 ### REPL
 @Yian
 
-- Merge into NOELLE, maybe clients use them differently
+- [x] Merge into NOELLE, maybe clients use them differently
+- Check the document for list of feature requests
 
 ### Utilities
 @Ziyang: CPF ones
