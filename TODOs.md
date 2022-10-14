@@ -17,7 +17,12 @@
 ### Loop DG Optimistic
 @Simone
 
-- A design that allows DG returned by LoopDependenceInfo to be modified, then generate another LDI object with the modified DG with an option to ignore all removable edges
+- A design that allows DG returned by LoopDependenceInfo to be modified, then generates another LDI object with the modified DG with an option to ignore all removable edges
+
+### Generic Autotuner
+@Enrico
+
+- A generic autotuner for all components to use
 
 
 ## CPF
