@@ -6,6 +6,11 @@
 - generate top-level Makefile and CMakeFile
 - CMake branch
 
+### DataFlow
+@Federico
+
+- Replace set with bitset to improve performance
+
 ### Inlining
 @Simone
 
