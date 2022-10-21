@@ -14,6 +14,11 @@
     - Customizations (a set of starting functions, traversing order (lambda function), ordered list of inlining)
 - Compute all options in one pass and the client decides on the subset.
 
+### SCC
+@Simone
+
+- The hierarchy of SCC attributes (e.g., SCC attrs -> reduction -> (Binary Reduction, Call Reduction)) 
+
 ### Loop DG Optimistic
 @Simone
 
