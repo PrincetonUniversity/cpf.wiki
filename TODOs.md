@@ -12,7 +12,7 @@
 - Replace set with bitset to improve performance
 
 ### Inliner
-@Simone
+@Simone @Bangyen
 
 - A new design with engine and protocols from the clients
     - Engine under core
