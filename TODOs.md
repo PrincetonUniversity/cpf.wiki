@@ -6,12 +6,12 @@
 - generate top-level Makefile and CMakeFile
 - CMake branch
 
-### DataFlow
+### [DataFlow Bitset](https://github.com/arcana-lab/noelle/issues/55)
 @Federico
 
 - Replace set with bitset to improve performance
 
-### [DataFlow Bitset](https://github.com/arcana-lab/noelle/issues/55)
+
 @Simone
 
 - A new design with engine and protocols from the clients
