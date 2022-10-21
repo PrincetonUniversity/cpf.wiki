@@ -34,6 +34,11 @@
 
 - A generic autotuner for all components to use
 
+### REPL
+@Yian
+
+- [x] Merge into NOELLE, maybe clients use them differently
+- [ ] Check the document for list of feature requests
 
 ## CPF
 
@@ -107,12 +112,6 @@ Decouple the profilers from CPF.
 - Profile-guided reduction only
 - Use NOELLE's static reduction
    - Moving non-speculative functionalities from CPF to NOELLE
-
-### REPL
-@Yian
-
-- [x] Merge into NOELLE, maybe clients use them differently
-- [ ] Check the document for list of feature requests
 
 ### Utilities
 @Ziyang: CPF ones
