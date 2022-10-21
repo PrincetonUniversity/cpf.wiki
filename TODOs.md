@@ -40,6 +40,11 @@
 - [x] Merge into NOELLE, maybe clients use them differently
 - [ ] Check the document for list of feature requests
 
+### Basic AA
+@Atmn
+
+Bring Basic AA in NOELLE without the bug
+
 ## CPF
 
 ### Preprocessing
