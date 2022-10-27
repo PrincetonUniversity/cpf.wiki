@@ -87,7 +87,7 @@ Decouple the profilers from CPF.
 @Ziyang
 
 - [x] Look into NOELLE's metadata clean
-- [x] Removed from CPF
+- [ ] Removed from CPF
 - Need to add cleaning debug symbols as a function as NOELLE's metadata clean
 - NOELLE's metadata clean has the problem of not removing the root to the profiling info
 
@@ -103,7 +103,7 @@ Decouple the profilers from CPF.
 ### Graph Algorithms
 @Ziyang
 
-- Check the usage in CPF (ebk is used in selector; EdmondsKarp is used in PSDSWPCritic)
+- [x] Check the usage in CPF (ebk is used in selector; EdmondsKarp is used in PSDSWPCritic)
 - Merge with NOELLE
 
 ### LAMP and PointsToProfiler
