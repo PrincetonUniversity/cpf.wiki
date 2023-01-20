@@ -19,20 +19,22 @@
     - Customizations (a set of starting functions, traversing order (lambda function), ordered list of inlining)
 - Compute all options in one pass and the client decides on the subset.
 
-### SCC
+### ~~SCC~~
 @Simone
 
-- The hierarchy of SCC attributes (e.g., SCC attrs -> reduction -> (Binary Reduction, Call Reduction)) 
+- [x] The hierarchy of SCC attributes (e.g., SCC attrs -> reduction -> (Binary Reduction, Call Reduction)) 
 
 ### Loop DG Optimistic
 @Simone
 
-- A design that allows DG returned by LoopDependenceInfo to be modified, then generates another LDI object with the modified DG with an option to ignore all removable edges
+- [x] A design that allows DG returned by LoopDependenceInfo to be modified, then generates another LDI object with the modified DG with an option to ignore all removable edges
+- [ ] Test @Ziyang
 
 ### Generic Autotuner
 @Enrico
 
-- A generic autotuner for all components to use
+- [x] A generic autotuner for all components to use
+- [ ] Test @Simone
 
 ### REPL
 @Yian @Nathan
@@ -59,13 +61,14 @@ Bring Basic AA in NOELLE without the bug
 
 - [x] Switch to NOELLE's PDG (`-noelle-disable-pdg-svf`)
     -  Need to disable NOELLE's callgraph integration with SVF as well @Simone
-- LoopDependenceInfo
+- [x] LoopDependenceInfo
   `std::vector<LoopStructure *> *getLoopStructures(void);`
   `LoopDependenceInfo *getLoop(LoopStructure *loop`
 From LoopDependenceInfo object, invokes:
 `SCCDAGAttrs *getSCCManager(void) const;`
   This gets better PDG and SCCDAG than building ourselves.
-- SCCManger: create SCCDAG from the optimistic version of the loop DG @Simone
+- [x] SCCManger: create SCCDAG from the optimistic version of the loop DG @Simone
+   - [ ] Test @Ziyang
 - [x] NOELLE builds the full program PDG, should build loop instead @Simone
 
 ### Induction Variables
@@ -81,7 +84,7 @@ From LoopDependenceInfo object, invokes:
 ### Profilers
 @Ziyang/Yebin
 
-Decouple the profilers from CPF.
+- [ ] Decouple the profilers from CPF.
 
 ### DbgClean
 @Ziyang
@@ -92,9 +95,9 @@ Decouple the profilers from CPF.
 - NOELLE's metadata clean has the problem of not removing the root to the profiling info
 
 ### Metadata (namer)
-@Ziyang
+@Ziyang @Yian
 
-- Replace with NOELLE's metadata manager
+- [ ]Replace with NOELLE's metadata manager
 
 ### Devirt and ExternalCallProm
 
@@ -109,14 +112,14 @@ Decouple the profilers from CPF.
 ### LAMP and PointsToProfiler
 @Yebin
 
-- Should get replaced by SLAMP, in its own repository
+- [x] Should get replaced by SLAMP, in its own repository
 
 ### Redux
 @Brian/Simone
 
-- Profile-guided reduction only
+- CPF keeps profile-guided reduction only
 - Use NOELLE's static reduction
-   - Moving non-speculative functionalities from CPF to NOELLE
+   - Moving non-speculative functionalities from CPF to NOELLE @Susan
 
 ### Utilities
 @Ziyang: CPF ones
